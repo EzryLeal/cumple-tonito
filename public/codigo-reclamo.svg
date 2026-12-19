@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Datos para reclamar el premio</title>
+  <desc id="desc">Teléfono 35534761. Código: 874000.</desc>
+  <rect x="14" y="20" width="872" height="526" rx="36" fill="#1b2a4e"/>
+  <rect x="8" y="10" width="872" height="526" rx="36" fill="#ffc72c" stroke="#1b2a4e" stroke-width="8"/>
+  <rect x="54" y="112" width="780" height="350" rx="24" fill="#ffffff" stroke="#1b2a4e" stroke-width="6"/>
+  <text x="444" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#1b2a4e">DATOS PARA TU PREMIO</text>
+  <text x="100" y="195" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#4a5d86">TELÉFONO</text>
+  <text x="790" y="195" text-anchor="end" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#1b2a4e">35534761</text>
+  <line x1="100" y1="235" x2="788" y2="235" stroke="#1b2a4e" stroke-width="4" stroke-dasharray="14 12"/>
+  <text x="100" y="314" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#4a5d86">Código:</text>
+  <text x="790" y="322" text-anchor="end" font-family="Arial, sans-serif" font-size="92" font-weight="700" fill="#ff5c58">874000</text>
+  <text x="444" y="512" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#1b2a4e">¡Guarda estos datos para tu premio!</text>
+</svg>
